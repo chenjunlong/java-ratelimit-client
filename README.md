@@ -1,8 +1,10 @@
+
+
 # java-ratelimit-client
 
 ### Java 限流组件 ###
 
-1.0版本介绍：
+1.1版本介绍：
 
 1、Spring Web Controller 接口的限流<br/>
 2、Dubbo 接口的限流<br/>
